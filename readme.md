@@ -80,7 +80,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost
 
 - Finding: Some customers have few orders, making predictions challenging for sparse data. Frequent customers provide stronger patterns for the model.
 
-
 - Insight: Adding a feature like order frequency (e.g., order_freq) can capture customer activity levels.
 ```
 
