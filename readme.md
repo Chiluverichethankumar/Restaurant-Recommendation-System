@@ -1,4 +1,4 @@
-# Restaurant Recommendation System for Soulpage IT Solutions Intern Assignment
+# Restaurant Recommendation System
 
 
 ## Overview
